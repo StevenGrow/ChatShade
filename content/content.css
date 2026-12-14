@@ -384,12 +384,8 @@ html[data-chatshade-enabled="true"] main :is([class*="bottom-0"], [class*="stick
   --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to) !important;
 }
 
-html[data-chatshade-enabled="true"] nav > div:first-child,
-html[data-chatshade-enabled="true"] nav > div:last-child,
-html[data-chatshade-enabled="true"] aside > div:first-child,
-html[data-chatshade-enabled="true"] aside > div:last-child,
-html[data-chatshade-enabled="true"] [data-testid*="sidebar"] > div:first-child,
-html[data-chatshade-enabled="true"] [data-testid*="sidebar"] > div:last-child,
+/* Do not paint arbitrary first/last children: the app shell uses one as a
+   full-size, pointer-events-none overlay above the sidebar contents. */
 html[data-chatshade-enabled="true"] nav [class*="sticky"],
 html[data-chatshade-enabled="true"] aside [class*="sticky"],
 html[data-chatshade-enabled="true"] [data-testid*="sidebar"] [class*="sticky"],

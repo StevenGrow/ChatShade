@@ -492,6 +492,17 @@ html[data-chatshade-enabled="true"] [class*="markdown"] code:not(pre code) {
   color: var(--chatshade-text-color) !important;
 }
 
+/* DIL cards keep a white native surface even when their text follows the dark theme. */
+html[data-chatshade-enabled="true"][data-chatshade-scheme="dark"] [data-dil-response] [data-d-component="card"] {
+  background-color: var(--chatshade-surface-bg) !important;
+  color: var(--chatshade-text-color) !important;
+}
+
+/* DIL exports diagrams as SVG images with black text baked into the data URL. */
+html[data-chatshade-enabled="true"][data-chatshade-scheme="dark"] [data-dil-response] [data-d-component="box"] img[src^="data:image/svg+xml"] {
+  filter: invert(1) hue-rotate(180deg) brightness(1.3);
+}
+
 html[data-chatshade-enabled="true"] ::selection {
   background: color-mix(in srgb, var(--chatshade-text-color) 24%, transparent);
   color: var(--chatshade-text-color);

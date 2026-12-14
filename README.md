@@ -22,13 +22,14 @@ The first public release was `v0.1.0`. The current source version is `v0.3.1`.
 - Runs only on `https://chatgpt.com/*`.
 - One switch to enable or disable ChatShade.
 - English and Simplified Chinese UI that follows the browser interface language.
-- Seven built-in presets:
+- Eight built-in presets:
   - Soft Ivory / 柔和米白
   - Warm Gray / 暖灰
   - Restful Green / 护眼绿
   - Mist Blue / 雾蓝灰
   - Blush Pink / 柔粉
   - Night Moss / 墨绿夜读
+  - Deep Sea Night / 深海蓝夜读
   - Starry Night / 星空夜读
 - Adjustable star intensity for the Starry Night preset, with live updates and a remembered setting.
 - Custom color pickers for:

@@ -67,6 +67,16 @@ const PRESETS = [
     }
   },
   {
+    id: "deep-sea-night",
+    nameMessage: "presetDeepSeaNight",
+    fallbackName: "Deep sea night",
+    colors: {
+      pageBackground: "#1a2430",
+      surfaceBackground: "#222f3d",
+      textColor: "#e6edf3"
+    }
+  },
+  {
     id: STARRY_PRESET_ID,
     nameMessage: "presetStarryNight",
     fallbackName: "Starry night",

@@ -59,6 +59,10 @@
     "message": "墨绿夜读",
     "description": "深色夜间阅读主题名称"
   },
+  "presetDeepSeaNight": {
+    "message": "深海蓝夜读",
+    "description": "深蓝色夜间阅读主题名称"
+  },
   "presetStarryNight": {
     "message": "星空夜读",
     "description": "带星空背景的深色阅读主题名称"

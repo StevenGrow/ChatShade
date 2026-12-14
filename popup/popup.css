@@ -166,11 +166,6 @@ h2 {
   border-color: var(--accent);
 }
 
-.preset-card[data-preset-id="starry-night"] {
-  grid-column: 1 / -1;
-  min-height: 68px;
-}
-
 .preset-name {
   display: block;
   margin-bottom: 8px;

@@ -59,6 +59,10 @@
     "message": "Night moss",
     "description": "Dark green night-reading theme name"
   },
+  "presetDeepSeaNight": {
+    "message": "Deep sea night",
+    "description": "Dark blue night-reading theme name"
+  },
   "presetStarryNight": {
     "message": "Starry night",
     "description": "Dark reading theme with a starry background"

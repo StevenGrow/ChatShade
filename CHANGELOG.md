@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Added the Deep Sea Night / 深海蓝夜读 preset for dark blue reading.
+- Restored readable diagram text and card backgrounds in dark presets for DIL content.
+
 ## v0.3.1
 
 - Fixed a compatibility issue with ChatGPT's current full-screen portal layer that could cover the entire page when ChatShade was enabled.

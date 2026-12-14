@@ -1,7 +1,8 @@
 # Changelog
 
-## Unreleased
+## v0.3.2
 
+- Restored the ChatGPT sidebar conversation list after a site layout change.
 - Added the Deep Sea Night / 深海蓝夜读 preset for dark blue reading.
 - Restored readable diagram text and card backgrounds in dark presets for DIL content.
 
